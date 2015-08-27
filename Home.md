@@ -6,4 +6,4 @@ Organization:
 * [**illDefined**](../tree/master/illDefined/) - Negative semantics tests written in ShExC. A parser may accept these ShExC strings, but a validator should reject them as being outside the expressivity of ShEx.
 * [**parsedSchemas**](../tree/master/parsedSchemas/) - JSON representations of the [ShExC schemas](../tree/master/schemas/).
 * [**ASTs**](../tree/master/ASTs/) - JSON representation of traditional atomata representations of the [ShExC schemas](../tree/master/schemas/).
-* [**validations**](../tree/master/validations/) - JSON representations of the results of validating [ShExC schemas](../tree/master/schemas/) against instance data. The [JSON validations](../tree/master/validations/manifest.json) associates a schema and some input data with a validation result.
+* [**validations**](../tree/master/validations/) - JSON representations of the results of validating [ShExC schemas](../tree/master/schemas/) against instance data. The [JSON manifest](../tree/master/validations/manifest.json) associates a schema and some input data with a validation result.
