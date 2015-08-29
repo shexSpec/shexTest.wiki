@@ -2,3 +2,8 @@
 * reason: Old behavior was inconsistent because if min and max were undefined, card was assumed to be {1,1}.
 * [**shexTest diffs**](../commit/6c09753138d94730d6ae93502f7099185d4680f2)
 * [**shex.js diffs**](../../shex.js/commit/e4105e914381bbc8ddf5d55ebcef12033fc002f6)
+
+<a name="add-properties-to-nested-expr"/>29 Aug 2015 [ericP](../../../ericprud): the [["(" someOfShape ")" cardinality? annotation* semanticActions]] [production](http://www.w3.org/2005/01/yacker/uploads/ShEx3?lang=perl&markup=html#prod-ShEx3-unaryShape) emits nested shape with outer properties unless they collide with inner properties. If so, they are added to an excapsulating `wrapper` object. This places attributes on the nested object, e.g. a `someOf`.
+* reason: eliminate spurious `group` objects with a single expression.
+* [**shexTest diffs**](../commit/dca9e0b0d631565b1b7b5d4063e9660a6655bf35)
+* [**shex.js diffs**](../../shex.js/commit/e0b4f289f7bd637ebf47a0e20a28dec673ec763f)
