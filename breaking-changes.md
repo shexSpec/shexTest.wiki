@@ -7,3 +7,7 @@
 * reason: eliminate spurious `group` objects with a single expression.
 * [**shexTest diffs**](../commit/dca9e0b0d631565b1b7b5d4063e9660a6655bf35)
 * [**shex.js diffs**](../../shex.js/commit/e0b4f289f7bd637ebf47a0e20a28dec673ec763f)
+
+<a name="remove-mf-from-mf-entries"/>20 Sept 2015 [hsolbrig](../../../hsolbrig): the "mf:entries" label in the manifest.jsonld and accompanying manifest-context.jsonld was confusing, as it implied a namespace where none existed.  Changed `"mf:entries": {"@id": "mf:entries"...` to `"entries" : {"@id": "mf:entries" ...` in the context and changed `"mf:entries" : [...` to just `"entries" : [...` in the manifest itself.
+* [**shexTest diffs**](../commit/f0a28a7c13ae22e132f9dfe3db3fa80791cc15cb)
+* [**test-suite diffs**](../../test-suite/commit/4299ad2306e39cfcbd62cc323b93a67e562fe7ba)
