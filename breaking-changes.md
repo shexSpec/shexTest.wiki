@@ -22,3 +22,12 @@
 * [**shexTest diffs**](../commit/3ad7e1f6090d2c6dbe6dfc39c31004b3a16334d7)
 * [**shex.js diffs**](../../shex.js/commit/c57de18928fdec1902ee41f22385bb3235bc4622)
 
+<a name="judiciously-change-valueClass-to-valueExpr"/>31 Oct 2015 [ericP](../../../ericprud): updated JSON representation: renamed properties:
+~ s/schema.valueClasses/schema.valueExprDefns/
+~ s/valueClassDefn.value/valueClassDefn.valueExpr/
+~ s/valueClassDefn/valueExprDefn/
+~ s/valueClassRef/valueExprRef/
+* reason: now have a consistent use of "valueExpr".
+* [**shexTest diffs**](../commit/35715864d80409b8fb149ba3e4783b732e2413e3)
+* [**shex.js diffs**](../../shex.js/commit/bed2fd53261479139d342b2c80a8d25543c271a4)
+
