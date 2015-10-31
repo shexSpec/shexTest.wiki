@@ -11,3 +11,14 @@
 <a name="remove-mf-from-mf-entries"/>20 Sept 2015 [hsolbrig](../../../hsolbrig): the "mf:entries" label in the manifest.jsonld and accompanying manifest-context.jsonld was confusing, as it implied a namespace where none existed.  Changed `"mf:entries": {"@id": "mf:entries"...` to `"entries" : {"@id": "mf:entries" ...` in the context and changed `"mf:entries" : [...` to just `"entries" : [...` in the manifest itself.
 * [**shexTest diffs**](../commit/f0a28a7c13ae22e132f9dfe3db3fa80791cc15cb)
 * [**test-suite diffs**](../../test-suite/commit/4299ad2306e39cfcbd62cc323b93a67e562fe7ba)
+
+<a name="valueClassRef-type-vcref"/>31 Oct 2015 [ericP](../../../ericprud): updated JSON representation: changed value constraint references valueClassRef: foo to be { type: vcref, valueClassRef :foo }
+* reason: valueClass, vcand and vcref can be treated uniformly as types, e.g. in vcands.
+* [**shexTest diffs**](../commit/d3d5623206afa2225af4fa4ae09c8012dfdd58a7)
+* [**shex.js diffs**](../../shex.js/commit/b0d737dbd4121c8b9ce65e1dc1cab68208c3ccf8)
+
+<a name="change-value-to-valueExpr"/>31 Oct 2015 [ericP](../../../ericprud): updated JSON representation: changed tripleConstraint.value to tripleConstraint.valueExpr.
+* reason: "value" was misleading and the new grammar will use valueExpr for a disjunction of valueClass, vcref and vcand.
+* [**shexTest diffs**](../commit/3ad7e1f6090d2c6dbe6dfc39c31004b3a16334d7)
+* [**shex.js diffs**](../../shex.js/commit/c57de18928fdec1902ee41f22385bb3235bc4622)
+
