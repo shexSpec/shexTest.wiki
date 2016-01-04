@@ -70,3 +70,8 @@
 ~ s/vcref/valueRef/
 * [**shexTest diffs**](../commit/84890eca64c411b5eebe2559d8be3c31a04fe645)
 * [**shex.js diffs**](../../shex.js/commit/80fb718fb9f4657632d6ef3714101629036c0ddc)
+
+<a name="valueSets-in-square-brackets"/>4 Jan 2016 [ericP](../../../ericprud): updated compact syntax to use []s around valueSets
+* [**shexTest diffs**](../commit/e8b42323dab8e551d64ba0d33ba1f7a1a0b969ac)
+* [**shex.js diffs**](../../shex.js/commit/b103aebb08df4ff656009f52c4b0b5e47427059a)
+
